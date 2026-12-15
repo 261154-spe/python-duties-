@@ -1,4 +1,5 @@
 # access_check 5
+# this program checks user access
 
 MAX_FAILED = 5
 
